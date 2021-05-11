@@ -20,9 +20,9 @@
 
 ## Game Documentation
 
-[Game Concept Document](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Game-Concept-Document)
+[Game Concept Document](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Concept-Document)
 
-[Game Design Document](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Game-Design-Document)
+[Game Design Document](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Design-Document)
 
 ***
 Confidential – Do not distribute
