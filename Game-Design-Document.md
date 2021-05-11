@@ -1,18 +1,18 @@
 # Table of Contents
 
-* [Game Overview](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Game-Overview)
+* [Game Overview](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Overview)
 
-* [Story](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Story)
+* [Story](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Story)
 
-* [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Gameplay-Mechanics)
+* [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Gameplay-Mechanics)
 
-* [Levels](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Levels)
+* [Levels](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Levels)
 
-* [Enemies](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Enemies)
+* [Enemies](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Enemies)
 
-* [Concept Art](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Concept-Art)
+* [Concept Art](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Concept-Art)
 
-* [Sound](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K/wiki/Sound)
+* [Sound](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Sound)
 
 ***
 Confidential – Do not distribute
