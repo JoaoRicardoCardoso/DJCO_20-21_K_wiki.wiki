@@ -17,7 +17,7 @@ The levels will have three different types of moving platforms:
 * Lifts (platforms that move when the player's on top of them and then return to their original position when the player gets out)
 
 # Special Lighting
-There is a specially colored light which disables the player's vampiric abilities. Its effect is only applied when the player is being hit by it, fading away as soon as the player leaves its illuminated area.
+There is a specially colored light which disables the player's vampiric abilities. Its effect is only applied when the player is being hit by it, fading away as soon as the player leaves the affected area.
 
 # Jump Pad
 These objects will launch the player into the air whenever the player jumps on top of them.
