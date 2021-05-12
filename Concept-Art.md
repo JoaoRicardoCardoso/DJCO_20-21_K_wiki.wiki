@@ -4,6 +4,9 @@
 * Teeth and fangs are covered in metal
 * Body augmentation - pointy ears are covered with a cybernetic device that connects across their face
 
+https://drive.google.com/file/d/1S2Phhc2qGe2y0NiYgC1Igla_Hby7F1xc/view?usp=sharing
+https://drive.google.com/file/d/1vQxeORoAfZNfe-oRcYi0ihe8LtpNxNsL/view?usp=sharing
+
 ***
 Confidential – Do not distribute
 
