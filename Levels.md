@@ -6,11 +6,16 @@ A level ends when the player reaches a specific location.
 
 
 # Moving platforms
-
+The levels will have three different types of moving platforms:
+* Retractable Platforms (platforms that go in and out of walls)
+* Flying cars (platforms whose movement is completely independent of the player's position)
+* Lifts (platforms that move when the player's on top of them and then return to their original position when the player gets out)
 
 # Lighting
+There is a specially colored light which disables the player's vampiric abilities. Its effect is only applied when the player is being hit by it, fading away as soon as the player leaves its illuminated area.
 
 # Jump Pad
+These objects will launch the player into the air whenever the player jumps on top of them.
 
 ***
 Confidential – Do not distribute
