@@ -11,7 +11,7 @@
 
 ### 3D Modelling Team
 
-* Mariana Sarmento
+* Mariana Sarmento - up201205439@up.pt
 
 ### Sound Designer Team
 
