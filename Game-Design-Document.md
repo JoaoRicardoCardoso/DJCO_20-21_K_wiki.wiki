@@ -12,6 +12,8 @@
 
 * [Concept Art](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Concept-Art)
 
+* [3D Modeling and Animation](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/3D-Modeling-and-Animation)
+
 * [Sound](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Sound)
 
 ***
