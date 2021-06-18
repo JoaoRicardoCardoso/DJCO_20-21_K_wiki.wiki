@@ -1,7 +1,7 @@
 # Premise
 
 The year is 2109, the rapid surge in the understanding of technology and science has led humanity to new heights. The creation of nanomachines and cybernetic implants has eliminated most forms of disease and disabilities, but in the midst of this technological renaissance, the monopoly on cognitive and physical enhancing implants has led to an authoritarian government, ruled by private corporations (nicknamed "The Tri-Sector"), hellbent on oppressing the lower masses for monetary gain. 
-It was also during this time that the existence of supernatural entities was proven. A hidden nocturnal society of werewolves, vampires, ghosts, and other beings was unveiled, forcing these individuals out of hiding, and sparking the depraved curiosity of Tri-Sector scientists and engineers.
+It was also during this time that the existence of supernatural entities was proven. A hidden nocturnal society of werewolves, vampires, ghosts and other beings was unveiled, forcing these individuals out of hiding, and sparking the depraved curiosity of Tri-Sector scientists and engineers.
 Echo, a vampire that was recently captured by the Tri-Sector to be turned into a guinea pig for furthering a newly created genetic engineering research program, escaped from their shackles and stole an experimental quantum accelerator implant. Now with the largest bounty ever set by the Tri-Sector Security Force, and equipped with the ability to stop time, the vampire will face thugs, supernatural beings, and enhanced super soldiers, and overthrow the tyrannical government and regain their freedom.
 
 # Player motivation
