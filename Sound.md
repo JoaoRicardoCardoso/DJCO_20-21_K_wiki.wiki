@@ -6,6 +6,10 @@ Middleware editor: fmod
 
 We began by creating a Game Sound Document, which would detail all of the sounds we have to make for the game, thus allowing us to work more effieciently.
 
+We synthesized sounds of wind, electricity and floating cars with Surge VST
+
+We recorded a plethora of foley, using rugs, cans, 
+
 ***
 Confidential – Do not distribute
 
