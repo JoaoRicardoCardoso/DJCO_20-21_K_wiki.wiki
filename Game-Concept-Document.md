@@ -7,7 +7,9 @@ Echo, a vampire that was recently captured by the Tri-Sector to be turned into a
 # Player motivation
 
 The player will have to defeat foes, such as humans and ghosts, using their supernatural powers, and make its way through the level, jumping from platform to platform, in order to overthrow the evil government.
-Unique Selling Proposition
+
+# Unique Selling Proposition
+
 This game offers an unique experience, mixing the very fun genres of 3D action and platformer and the intriguing story of a vampire with supernatural powers, told in a futuristic and cyberpunk-like world.
 
 # Target market
