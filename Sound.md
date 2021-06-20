@@ -8,7 +8,7 @@ We began by creating a Game Sound Document, which would detail all of the sounds
 
 We synthesized sounds of wind, electricity and floating cars with Surge VST
 
-We recorded a plethora of foley, using a rug, a can, metal caps, cutlery, a linen bag, plastic snorkels, an harmonica, an ocarina, whistles, 
+We recorded a plethora of foley, using a rug, a can, metal caps, cutlery, a linen bag, plastic snorkels, an harmonica, an ocarina, whistles, shoes, paper, books
 
 ***
 Confidential – Do not distribute
