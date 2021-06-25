@@ -1,8 +1,8 @@
 # Table of Contents
 
-* [Game Overview](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Overview)
+* [Game Concept](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Concept)
 
-* [Story](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Story)
+* [Premise](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Premise)
 
 * [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Gameplay-Mechanics)
 
