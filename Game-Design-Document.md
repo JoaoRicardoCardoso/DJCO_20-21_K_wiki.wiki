@@ -2,8 +2,6 @@
 
 * [Game Concept](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Concept)
 
-* [Premise](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Premise)
-
 * [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Gameplay-Mechanics)
 
 * [Levels](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Levels)
