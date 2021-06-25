@@ -4,6 +4,8 @@
 
 * [Game Concept](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Concept)
 
+* [Game Interface](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Interface)
+
 * [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Gameplay-Mechanics)
 
 * [Level Design](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Level-Design)
