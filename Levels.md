@@ -1,26 +1,31 @@
-# Layout
-Most of the levels will have the player moving on rooftops or other platforms surrounding skyscrapers, facing enemies along the way.
+We were able to implement one level. Future levels could be easily implemented following the same principles of the first.
 
-The rooftops are larger areas, where enemies can usually be found, and most traversal involves static platforms.
+# Setting
+We decided to make the level of the game in a big and futuristic city, during the middle of the night, to complement the more mature and darker themes of the game. Since the game follows a cyberpunk theme, we added some neon signs to create the intended atmosphere.
+
+![City](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/blob/main/imgs/City.png)
+
+# Layout
+The level has the player moving on rooftops or other platforms surrounding skyscrapers, facing enemies along the way.
+
+The rooftops are large areas, where enemies can usually be found, and most traversal involves static platforms.
 
 Sometimes, reaching another rooftop requires precise movement along the sides of other buildings, usually involving smaller areas or moving platforms, like scaffolding or flying cars, respectively.
 
-Along the level, other elements will affect the player's mobility, either extending it, like the Launch Pad, which launches the player into the air; or reducing it, like the special light that disables the player's vampiric abilities.
+Along the level, other elements will extend the player's mobility, like the Launch Pad, which launches the player into the air.
 
 A level ends when the player reaches a specific location.
 
 
-# Moving platforms
-The levels will have three different types of moving platforms:
-* Retractable Platforms (platforms that go in and out of walls)
-* Flying cars (platforms whose movement is completely independent of the player's position)
-* Lifts (platforms that move when the player's on top of them and then return to their original position when the player gets out)
+# Flying cars
+These moving vehicles help the player reach specific places on the level.
 
-# Special Lighting
-There is a specially colored light which disables the player's vampiric abilities. Its effect is only applied when the player is being hit by it, fading away as soon as the player leaves the affected area.
+![FlyingCar](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/blob/main/imgs/FlyingCar.png)
 
 # Jump Pad
-These objects will launch the player into the air whenever the player jumps on top of them.
+These objects will launch the player into the air whenever the player jumps or stands on top of them.
+
+![JumpPad](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/blob/main/imgs/JumpPad.png)
 
 ***
 Confidential – Do not distribute
