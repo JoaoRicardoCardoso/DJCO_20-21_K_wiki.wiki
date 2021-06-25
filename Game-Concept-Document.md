@@ -4,7 +4,7 @@ The year is 2109, the rapid surge in the understanding of technology and science
 It was also during this time that the existence of supernatural entities was proven. A hidden nocturnal society of werewolves, vampires, ghosts and other beings was unveiled, forcing these individuals out of hiding, and sparking the depraved curiosity of Tri-Sector scientists and engineers.
 Echo, a vampire that was recently captured by the Tri-Sector to be turned into a guinea pig for furthering a newly created genetic engineering research program, escaped from their shackles and stole an experimental quantum accelerator implant. Now with the largest bounty ever set by the Tri-Sector Security Force, and equipped with the ability to stop time, the vampire will face thugs, supernatural beings, and enhanced super soldiers, and overthrow the tyrannical government and regain their freedom.
 
-# Player motivation
+# Player Motivation
 
 The player will have to defeat foes, such as humans and ghosts, using their supernatural powers, and make its way through the level, jumping from platform to platform, in order to overthrow the evil government.
 
@@ -12,7 +12,7 @@ The player will have to defeat foes, such as humans and ghosts, using their supe
 
 This game offers an unique experience, mixing the very fun genres of 3D action and platformer and the intriguing story of a vampire with supernatural powers, told in a futuristic and cyberpunk-like world.
 
-# Target market
+# Target Market
 
 This game is aimed at teenagers and young-adults, especifically vampire and cyberpunk enthusiasts.
 # Target rating
@@ -25,11 +25,11 @@ This game is aimed at teenagers and young-adults, especifically vampire and cybe
 
 This game is gonna be a True 3D third-person platformer/action game. The story includes themes such as supernatural, sci-fi and cyberpunk.
 
-# Target platform and HW requirements
+# Target Platform and HW Requirements
 
 This game will be made for PC.
 
-# Competitive analysis
+# Competitive Analysis
 
 ## Infamous
 
