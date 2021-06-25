@@ -4,7 +4,7 @@
 
 * [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Gameplay-Mechanics)
 
-* [Levels](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Levels)
+* [Level Design](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Level-Design)
 
 * [Enemies](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Enemies)
 
