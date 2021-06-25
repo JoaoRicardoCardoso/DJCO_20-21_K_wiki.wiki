@@ -1,15 +1,14 @@
-Human AI
-- can see the player
-- can hear the player
-- stays idle/moves on a predicted path (patrolling between set points)
-- after they see player they follow him and in close range attack him
+All enemies patrols a pre-defined area, looking for the player. When they detects him (by sight or hearing), they becomes aggressive, walking towards him and attacking him.
 
+### Guard
+The guard has a defined path of patrol, can both see and hear the player, and attack him periodically.
 
-Ghost AI 
-- can see the player
-- can't hear the player
-- picks random patrol point on the map and moves to it and after it arrives to that points picks another random one
-- after they see player they follow him and when they overlap (collide) with the player they start draining hp
+![Guard](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/blob/main/imgs/Guard.png)
+
+### Ghost
+The ghost follows a random path inside an area, can see the player but can't hear him. When in contact with the player, the ghost slowly drains his health.
+
+![Ghost](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/blob/main/imgs/Ghost.png)
 
 ***
 Confidential – Do not distribute
