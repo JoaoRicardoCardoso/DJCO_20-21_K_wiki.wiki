@@ -1,5 +1,7 @@
 # Table of Contents
 
+* [Team](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Team)
+
 * [Game Concept](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Game-Concept)
 
 * [Gameplay/Mechanics](https://github.com/JoaoRicardoCardoso/DJCO_20-21_K_wiki/wiki/Gameplay-Mechanics)
